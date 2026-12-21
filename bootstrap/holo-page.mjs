@@ -113,7 +113,7 @@ if (!index.some((entry) => entry.sha256 === model)) fail(`registry/index.json do
 const escape = (text) =>
   String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const live = new URL(meta.live);
-const holoSearch = new URL("https://humuhumu33.github.io/holo-search/");
+const holoSearch = new URL("https://trinityinvestor.github.io/holo-search/");
 // The canonical frame: the template's Pages site publishes it on every push
 // to main. HOLO_FRAME_HOST points a local build at a frame published with
 // frame/publish.mjs, for a test; --check rejects a page built that way.
